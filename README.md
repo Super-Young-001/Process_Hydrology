@@ -1,2 +1,2 @@
 # Process_Hydrology
-Hydrology methods
+Main Hydrology processes and their calculation/estimation methods
